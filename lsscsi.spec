@@ -7,6 +7,11 @@ Summary:	List SCSI devices (or hosts) and associated information
 Url:		https://sg.danny.cz/scsi/lsscsi.html
 Source0:	http://sg.danny.cz/scsi/%{name}-%{version}.tgz
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 %description
 Uses information provided by the sysfs pseudo file system in Linux kernel
 2.6 series to list SCSI devices or all SCSI hosts. Includes a "classic"
