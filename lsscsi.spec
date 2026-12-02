@@ -1,10 +1,10 @@
 Name:		lsscsi
 Version:	0.32
-Release:	1
+Release:	2
 License:	GPLv2
 Group:		System/Kernel and hardware
 Summary:	List SCSI devices (or hosts) and associated information
-Url:		https://sg.danny.cz/scsi/lsscsi.html
+Url:		http://sg.danny.cz/scsi/lsscsi.html
 Source0:	http://sg.danny.cz/scsi/%{name}-%{version}.tgz
 
 BuildRequires:	autoconf
